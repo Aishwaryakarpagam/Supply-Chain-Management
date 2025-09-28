@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KONE Inventory Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image.jpeg" href="kone.jpeg"/>
+</head>
+<body>
+  <!-- Login Page -->
+  <div class="login-page" id="loginPage">
+    <h2>KONE Inventory Login</h2>
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+    <button onclick="login()">Login</button>
+    <p id="loginError" class="error"></p>
+  </div>
+
+  <!-- Inventory Dashboard -->
+  <div class="container hidden" id="dashboard">
+    <h1>KONE Spare Parts Inventory</h1>
+
+    <form id="inventory-form">
+      <div class="form-row">
+        <input type="text" id="partName" placeholder="Part Name" required />
+        <input type="text" id="partID" placeholder="Part ID" required />
+        <input type="number" id="quantity" placeholder="Quantity" required />
+        <input type="text" id="location" placeholder="Location" required />
+        <button type="submit" id="addBtn">Add Spare Part</button>
+      </div>
+    </form>
+
+    <input type="text" id="search" placeholder="Search by part name..." />
+
+    <table>
+      <thead>
+        <tr>
+          <th>Part Name</th>
+          <th>Part ID</th>
+          <th>Quantity</th>
+          <th>Location</th>
+          <th>Last Updated</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="inventory-table"></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
